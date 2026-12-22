@@ -1,0 +1,247 @@
+340.0|Conselheiro real
+340.1|Governador
+340.2|Vice-governador
+340.3|Almirante
+340.4|Rico banqueiro
+340.5|Dono de fazenda
+340.6|Rico mercador
+340.7|General
+340.8|Senhor de engenho
+340.9|Capitão mercante
+340.10|Conselheiro
+340.11|Coronel
+340.12|Dono de loja
+340.13|Major
+340.14|Taverneiro
+340.15|Mestre de navio
+340.16|Sargento
+340.17|Balconista
+340.18|Marinheiro
+340.19|Lavrador
+340.20|Trapaceiro
+340.21|Canalha
+340.22|Indigente
+340.23|Mendigo
+341.0|Barão
+341.1|Conde
+341.2|Marquês
+341.3|Duque
+341.4|Príncipe
+342.0|você dá Cartas de Corso a jovens corsários.
+342.1|você informa o rei sobre as colônias rivais.
+342.2|você representa o rei no comércio com outras colônias.
+343.0|você aconselha o governador em assuntos de estado.
+343.1|os mercadores disputam seu favor.
+343.2|você é um político astuto e esperto.
+344.0|a marinha de Sua Majestade está sob seu comando.
+344.1|você comanda uma esquadra de poderosos navios de guerra.
+344.2|você sorri ao lembrar a "frota" que comandou no Caribe.
+345.0|o tesouro pirata sustenta seus negócios.
+345.1|pouco se sabe do seu passado de pirata sanguinário.
+345.2|você financia quem busca fortuna no Novo Mundo.
+346.0|você engorda e enriquece na sua fazenda em %s.
+346.1|as tavernas vendem produtos da sua fazenda em %s.
+346.2|as damas vestem algodão fino da sua fazenda em %s.
+347.0|seu negócio de exportação deixa você rico.
+347.1|sua frota mercante cruza os mares do mundo.
+347.2|as damas sonham com um convite para suas festas.
+348.0|o rei faz de você comandante de todos os exércitos.
+348.1|você aconselha o rei em assuntos militares.
+348.2|você lidera campanhas contra os inimigos do país.
+349.0|você enriquece vendendo colheitas a mercadores locais.
+349.1|o sol dos trópicos e a chuva morna nutrem suas lavouras.
+349.2|seu melado é famoso em todo o Novo Mundo.
+350.0|as mulheres da cidade esperam ansiosas sua próxima visita.
+350.1|você traz presentes caros da Europa para as damas.
+350.2|sempre há um belo lucro a fazer.
+351.0|você aconselha o governador em assuntos de comércio.
+351.1|você debate os impostos nas colônias.
+351.2|os outros conselheiros invejam seus feitos de corsário.
+352.0|você comanda os soldados que protegem a cidade.
+352.1|seu uniforme vistoso impressiona as damas.
+352.2|você comanda a guarda de honra do governador.
+353.0|você vende utensílios às mulheres da cidade.
+353.1|você vende artigos de luxo vindos da Espanha.
+353.2|você negocia especiarias do Oriente.
+354.0|seus antigos feitos deixaram você famoso.
+354.1|você lidera a milícia local contra invasores.
+354.2|o governador consulta você sobre assuntos militares.
+355.0|capitães recrutam gente entre os patifes da sua taverna.
+355.1|viajantes vêm ouvir as últimas fofocas.
+355.2|tipos suspeitos vendem mapas do tesouro a capitães ingênuos no seu bar.
+356.0|você mantém a tripulação e o navio em ordem.
+356.1|seus anos de mar impõem respeito à tripulação.
+356.2|o capitão valoriza o que você sabe do Caribe.
+357.0|você treina os moradores para defender a cidade.
+357.1|sua destreza com o alfanje é muito admirada.
+357.2|você protege os moradores de piratas cruéis.
+358.0|você finge ouvir com interesse as façanhas de outros aventureiros.
+358.1|você atende viajantes de todas as Índias Ocidentais.
+358.2|você ouve as lamúrias do povo da cidade.
+359.0|seus poucos dotes põem comida no seu bucho.
+359.1|você recebe ordens em vez de dar.
+359.2|você diverte a garotada com mentiras sobre suas aventuras.
+360.0|sua força e determinação são valorizadas.
+360.1|seus braços fortes servem a mesa do seu patrão.
+360.2|você sonha com o que poderia ter sido.
+361.0|seus poucos dotes mal mantêm você vivo.
+361.1|você mente e trapaceia só para sobreviver.
+361.2|você se arrasta de um bico a outro.
+362.0|você bate carteiras e vive de migalhas.
+362.1|você vira o famoso "capitão que virou ladrão".
+362.2|você leva uma vida brutal e triste de crimes.
+363.0|você sobrevive vendendo peixe.
+363.1|as dívidas só crescem e levam você ao desespero.
+363.2|você dorme nas ruas do mercado.
+364.0|você furta trocados dos ricos.
+364.1|você sonha com as riquezas que deveriam ser suas.
+364.2|o povo zomba de você ao passar para seus afazeres.
+365.0|da Espanha
+365.1|da Inglaterra
+365.2|da França
+365.3|da Holanda
+365.4|pirata
+366.0|Pânico
+366.1|Abalado
+366.2|Irado
+366.3|Firme
+366.4|Forte
+366.5|Feroz
+367.0|Florete
+367.1|Espada
+367.2|Alfanje
+368.0|da Espanha
+368.1|da Inglaterra
+368.2|da França
+368.3|da Holanda
+368.4|pirata
+368.5|incerta
+369.0|furioso
+369.1|infeliz
+369.2|satisfeito
+369.3|feliz
+370.0|um aprendiz
+370.1|um marujo
+370.2|um aventureiro
+370.3|um corsário
+370.4|um aprendiz
+371.0|Guarda
+371.1|Rival
+371.2|Amotinado
+371.3|Capitão rival
+371.4|Capitão
+372.0|norte
+372.1|sul
+372.2|leste
+372.3|oeste
+373.0|"Janeiro"
+373.1|"Fevereiro"
+373.2|"Março"
+373.3|"Abril"
+373.4|"Maio"
+373.5|"Junho"
+373.6|"Julho"
+373.7|"Agosto"
+373.8|"Setembro"
+373.9|"Outubro"
+373.10|"Novembro"
+373.11|"Dezembro"
+374.0|%s%s vs. %s
+374.1|Força:
+374.2|Moral:
+374.3|     homens
+374.4|o navio
+374.5|Arma:
+375.0|Sr.
+375.1|Alferes
+375.2|Capitão
+375.3|Major
+375.4|Coronel
+375.5|Almirante
+375.6|Barão
+375.7|Conde
+375.8|Marquês
+375.9|Duque
+376.0|s
+376.1|Um
+376.2|Dois
+376.3|Três
+376.4|Quatro
+376.5|Cinco
+376.6|Seis
+376.7|Sete
+376.8|Oito
+376.9|Nove
+376.10|Os dez
+376.11|Nenhum
+377.0|uma vez
+377.1|duas vezes
+377.2|%s vezes
+378.0|Espanha
+378.1|Inglaterra
+378.2|França
+378.3|Holanda
+379.0|Sul
+379.1|SSO
+379.2|Sudoeste
+379.3|OSO
+379.4|Oeste
+379.5|ONO
+379.6|Noroeste
+379.7|NNO
+379.8|Norte
+379.9|NNE
+379.10|Nordeste
+379.11|ENE
+379.12|Leste
+379.13|ESE
+379.14|Sudeste
+379.15|SSE
+380.0|primeira
+380.1|segunda
+380.2|terceira
+380.3|quarta
+380.4|quinta
+380.5|sexta
+380.6|sétima
+380.7|oitava
+380.8|nona
+380.9|décima
+381.0|Pirata capturado
+381.1|Irmã resgatada
+381.2|Pai resgatado
+381.3|Mãe resgatada
+381.4|Tio resgatado
+381.5|Casou-se
+381.6|Trem de Prata
+381.7|Frota de Ouro
+381.8|Tesouro inca
+381.9|Título de nobreza
+382.0|As Dez Grandes Missões Piratas
+382.1|Você consegue cumprir as Dez Missões Piratas e virar o maior pirata de todos os tempos?
+382.2|Você cumpriu a %s Missão Pirata!
+382.3|Você cumpriu as Dez Missões! Você é o maior pirata de todos os tempos!
+382.4|Você cumpriu %s das Missões Piratas.
+382.5|Sua história começa...
+385.0|Falcão inglês
+386.0|Corsário francês
+387.0|Corsário holandês
+388.0|Explorador inglês
+389.0|Aventureiro francês
+390.0|Mercador holandês
+391.0|Renegado espanhol
+392.0|Aventureiro inglês
+393.0|Huguenote francês
+394.0|Corsário francês
+395.0|Aventureiro holandês
+396.0|Bucaneiro inglês
+397.0|Bucaneiro francês
+398.0|Aventureiro holandês
+399.0|Pirata inglês
+400.0|Guarda espanhola
+401.0|John Hawkins
+402.0|Francis Drake
+403.0|Piet Heyn
+404.0|L'Ollonais
+405.0|Henry Morgan
+406.0|De Pointis

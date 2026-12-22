@@ -1,0 +1,289 @@
+297.0|  Mapas\r
+298.0|  Visitar o governador\r
+298.1|  Dividir o saque\r
+303.0|Jan
+303.1|Fev
+303.2|Mar
+303.3|Abr
+303.4|Mai
+303.5|Jun
+303.6|Jul
+303.7|Ago
+303.8|Set
+303.9|Out
+303.10|Nov
+303.11|Dez
+304.0|Janeiro
+304.1|Fevereiro
+304.2|Março
+304.3|Abril
+304.4|Maio
+304.5|Junho
+304.6|Julho
+304.7|Agosto
+304.8|Setembro
+304.9|Outubro
+304.10|Novembro
+304.11|Dezembro
+305.0|Pinaça
+305.1|Chalupa
+305.2|Barca
+305.3|Urca
+305.4|Mercante
+305.5|Fragata
+305.6|Nau de guerra
+305.7|Galeão
+305.8|Galeão leve
+305.9|Forte
+305.10| (avariado)
+306.0|Lutando
+306.1|Vivendo
+306.2|Próspero
+306.3|Rico
+307.0|Preço
+307.1|Ouro
+307.2|Comida
+307.3|Bens
+307.4|Canhões
+307.5|Porão livre:
+307.6| peças de ouro saqueadas!
+307.8|Pçs
+307.9|Ton
+307.10|Dias
+307.11|Homens
+308.0|uma pinaça
+308.1|uma chalupa
+308.2|uma barca
+308.3|uma urca
+308.4|um mercante
+308.5|uma fragata
+308.6|uma nau de guerra
+308.7|um galeão
+308.8|um galeão leve
+309.0|fraco
+309.1|médio
+309.2|forte
+310.0|S
+310.1|SSO
+310.2|SO
+310.3|OSO
+310.4|O
+310.5|ONO
+310.6|NO
+310.7|NNO
+310.8|N
+310.9|NNE
+310.10|NE
+310.11|ENE
+310.12|L
+310.13|ESE
+310.14|SE
+310.15|SSE
+311.0|Velas rotas
+311.1|Sem um mastro
+311.2|Casco furado
+312.0|Pouco
+312.1|Parte
+312.2|Quase tudo
+313.0|cidadãos
+313.1|fregueses
+313.2|viajantes
+313.3|tripulantes
+314.0|Mercante
+314.1|Ao mar
+314.2|Deixar
+314.3|Cidade
+314.4|Bando
+315.4|Novas do navio:\r
+315.5|  (sem registros)\r
+316.0|  Procurar
+316.1|  Salvar jogo
+316.2|  Dividir bando
+316.3|  Unir bando
+317.1|Visitou %s.
+317.2|Nomeado %s %s.
+317.3|Saqueou %s.
+317.4|Capturou %s %s.
+317.5|Afundou %s %s.
+317.6|Lutou com %s %s.
+317.7|Achou o tesouro inca perdido!
+317.8|Achou um tesouro enterrado!
+317.9|%s em %s.
+317.10|%s oferece anistia!
+317.11|Índios atacam %s.
+317.12|Nova mina de ouro em %s.
+317.13|Malária assola %s.
+317.14|Novo governador em %s.
+317.15|Piratas saqueiam %s.
+317.16|%s em guerra com %s.
+317.17|%s e %s fazem as pazes.
+317.18|%s se alia a %s.
+317.19|%s captura %s.
+317.20|Frota de Ouro em %s.
+317.21|Trem de Prata em %s.
+317.22|Tomou %s para %s.
+317.23|Não conseguiu tomar %s.
+317.24|Capturou a Frota de Ouro!
+317.25|Capturou o Trem de Prata!
+317.26|Resgatou: %s.
+317.28|Aceitou carta para %s.
+317.29|Aceitou papéis para %s.
+317.30|Pirata %n perto de %s.
+317.31|Aceitou resgate em %s.
+317.32|Entregou carta a %s.
+317.33|Entregou papéis a %s.
+317.34|Capturou o pirata %n.
+317.35|Resgatou preso de %s.
+317.36|Governador não gostou da falha.
+318.0|Carta de Corso
+318.1|Sem título
+318.2|Cauteloso
+318.3|Hostil
+319.0|  Prisioneiros\r
+319.1|  %n (Caçador)\r
+319.2|  %n (Pirata)\r
+319.3|Navios:\r
+320.0|\r\r\r%s\r (%s)\r %s\r%s\r %d soldados\r %d moradores\r%s
+320.1|%s\r (sem dados)\r
+320.2| %s forte%s
+320.3| %u.000 de ouro
+320.4|Fatos recentes em %s deixaram seus dados velhos.\r
+321.0|Dados das cidades
+321.1|Escolha a cidade:
+321.2|Seguir
+322.0|"Meu caro %s %s
+322.1|, somos aliados da
+322.2|, %sestamos em guerra com a
+322.4|%s e a %s
+322.5|%s, a %s e a %s
+322.6|. Eu o encarrego de caçar e destruir os navios e cidades inimigos!"
+322.7|e
+323.0|Depois do jantar, você visita seu contato (%s). "Anotei as últimas novas e fofocas da casa do governador", diz ela. "Veja..."
+323.1|informante
+323.2|esposa
+324.0|%s: está em %s.
+324.1|Espanha
+324.2|Peru
+325.0|$1Quer vender algum navio?$0\r
+325.1|$1Quer consertar algum navio?$0\r
+325.2|  Não, obrigado\r
+325.3|  %s%s: %g0 de ouro\r
+325.4|  %s (sem avarias)\r
+325.5|  Navio vendido\r
+325.6|  Navio consertado\r
+325.7|Traga os navios ao porto primeiro!
+325.8|Não precisa de mim hoje!
+325.9|Quer vender algum canhão?
+325.10|Porão  %d ton.
+325.11|Pirata %s
+325.12|Armador
+326.0|Um forte guarda a entrada do porto.
+326.1|%s fortes guardam a entrada do porto.
+326.2|A Frota de Ouro está no porto!
+326.3|O Trem de Prata está na cidade!
+326.4|Entrar de navio
+326.5|Marchar até lá
+326.6|vila do interior
+326.7|cidade litorânea
+326.8|Um forte guarda o caminho da cidade.
+326.9|%s fortes guardam o caminho da cidade.
+327.0|Carregando
+327.1|Carregados
+327.2|Luta
+327.3|Total
+327.4|Subir
+327.5|Baixar
+327.6|Sem avarias
+327.7|o capitão inimigo
+327.8|Ventos %s
+327.9|de %s
+327.10|  canhões   homens
+328.0|Mapa do tesouro
+328.1|Mapa até %s perdido
+328.2|Mapa do tesouro inca perdido
+328.3|Sumido
+328.4|\rPerto de %s
+329.0|Aberto
+329.1|Abrigo
+329.2|Pântano
+329.3|Rio
+329.5|    Homens  Armas
+329.6|Bando
+329.7|Defesa
+329.8|Terreno:
+329.9|Moral:
+330.0|seus planos promissores
+330.1|sua recente visita a %s
+330.2|sua promoção a %s %s
+330.3|seus homens alegres saqueando %s
+330.4|sua ousada captura de %s %s
+330.5|seu afundamento magistral de %s %s
+330.6|seu heroico combate com %s %s
+330.7|sua descoberta do tesouro inca
+330.8|sua descoberta do tesouro enterrado
+330.22|sua tomada de %s para a coroa %s
+330.23|seu ataque fracassado a %s
+330.24|sua audaz captura da Frota de Ouro
+330.25|sua audaz captura do Trem de Prata
+330.26|o resgate emocionante (%s)
+331.0|covarde
+331.1|promissor
+331.2|conhecido
+331.3|famoso
+331.4|notório
+331.5|infame
+332.0|aprendiz
+332.1|marujo
+332.2|aventureiro
+332.3|corsário
+332.4|aprendiz
+333.0|ótima
+333.1|boa
+333.2|razoável
+333.3|ruim
+334.0|irmã
+334.1|pai
+334.2|mãe
+334.3|tio
+335.0|Você não alcançou nenhum posto
+335.1|Você alcançou o título de
+335.3| e %s %s
+335.4|um insignificante
+335.5|um pouco conhecido
+335.6|um mediano
+335.7|um digno
+335.8|um respeitado
+335.9|um admirado
+335.10|um importante
+335.11|um ilustre
+336.0|Você juntou %g0 peças de ouro %sna carreira, o que faz de você %s.
+336.1|e %u acres de terra
+336.2|um pobretão sem vintém
+336.3|um homem muito pobre
+336.4|um homem remediado
+336.5|um homem próspero
+336.6|um homem rico
+336.7|um homem muito rico
+336.8|um homem riquíssimo
+337.0|Seus feitos em alto-mar lhe dão a fama de %s capitão.
+337.1|Sua parte no saque da expedição é de %g0 peças de ouro. Seu desempenho nesta viagem lhe dá a fama de %s capitão.
+337.2|um covarde
+337.3|um cauteloso
+337.4|um ativo
+337.5|um audaz
+337.6|um ousado
+337.7|um destemido
+337.8|um intrépido
+338.0|Você não conseguiu uma noiva.\r
+338.1|Sua esposa é %s.\r
+338.2|uma megera
+338.3|uma moça atraente
+338.4|uma moça doce e alegre
+338.5|uma mulher linda e encantadora
+339.0|Ao longo das viagens, você se tornou %s.\r
+339.1|um homem amargo
+339.2|um homem solitário
+339.3|um homem realizado
+339.4|um homem contente
+339.5|um homem alegre
+339.6|um homem feliz

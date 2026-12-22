@@ -1,0 +1,121 @@
+15.0|Você é um marujo pobre num navio mercante. Um dia, piratas abordam o navio! Você saca a espada para enfrentar o capitão pirata!
+16.0|Impressionados com sua coragem, os bucaneiros fazem de você capitão! Logo o navio chega a uma cidade amiga.
+17.0|Numa viagem ao Caribe, um galeão espanhol aborda seu navio! "Não queremos essa escória estrangeira aqui!", rosna o líder, sacando a espada.
+18.0|Você venceu! Você leva o navio a um porto amigo.
+19.0|Em busca de aventura, você se juntou a piratas! "Ache navios ricos e será nosso capitão!" Logo você lidera os homens a bordo do primeiro navio. O capitão inimigo barra o caminho.
+20.0|Preso a um contrato numa fazenda, você se uniu a bucaneiros. "Ajude na fuga e será nosso capitão!" Você entra escondido num navio no porto.
+21.0|Você venceu! Dias depois, você chega a um porto amigo.
+22.0|Você derrotou o inimigo! O navio segue a um porto amigo para recrutar e abastecer.
+23.0|Você é um jovem pirata. As últimas viagens deram azar, e você decide duelar com o velho capitão pelo comando do navio!
+24.0|Vitorioso, você é o novo líder dos bucaneiros!
+25.0|Jovem capitão, seu navio é abordado por piratas! Você saca a espada para enfrentar o capitão bucaneiro.
+26.0|Piratas capturam você. "Junte-se a nós ou vai andar na prancha!" Você desafia o capitão para um duelo!
+27.0|Você derrotou o velho capitão! O novo líder é você! Um governador lhe dá uma "Carta de Corso". Hora da aventura!
+28.0|Você derrotou o inimigo! Um governador lhe dá uma "Carta de Corso". Hora da aventura!
+29.0|Jovem e pobre, você se escondeu num navio rumo ao Caribe. Piratas atacam o navio, e você enfrenta o capitão pirata em combate!
+30.0|Você venceu! Os bucaneiros elegem você capitão na hora! Você vai ao porto recrutar mais homens.
+31.0|O governador fala. "Bem-vindo à Guarda Costeira, capitão. Proteja nossos navios dos piratas. Boa caçada!" Logo você aborda o primeiro navio inimigo.
+32.0|Você venceu! Os piratas foram derrotados, e você leva o navio ao porto para abastecer.
+33.0|Você decide fugir dessa vida de escravo por dívidas e embarca com uns marujos locais.
+34.0|Os marujos são bucaneiros! Vocês varrem o Caribe atrás de fama e saque, mas a viagem não dá lucro. Os homens indicam você para o comando! Vença o velho capitão.
+35.0|Para alimentar sua mãe faminta, você rouba pão pela porta dos fundos da mansão de um nobre - e é pego!
+36.0|O juiz ouve o caso. "Escória como você não leva a lei a sério! Dez anos de trabalho forçado numa fazenda vão ensinar respeito!"
+37.0|Você e seu bando valente navegam até um porto amigo.
+38.0|O governador de San Juan embolsa seu ouro. "Tenho o grande prazer de lhe dar o posto de alferes na Guarda Costeira. Agora você pode dar o troco naqueles demônios piratas!"
+39.0|"Claro, você também deve proteger nossos navios. Não vá esquecer a diferença...
+40.0|Na primeira viagem você avista um navio pirata! "Tome aquele navio", grita o capitão, "e ele é seu!"
+41.0|Vitorioso, você leva o navio ao porto.
+42.0|(solt.)
+43.0|$2Os piratas mais famosos do mundo.$0\r\r$1   Nome                    Pontos$0
+44.0|Capitão protestante na França católica, você e sua família são presos por ordem do cardeal Richelieu. Por fim, um velho amigo importante faz uma visita. Você pede: "Deixe-me partir para o Novo Mundo!"
+45.0|Apesar da derrota, os piratas ficaram impressionados com sua coragem. Eles nomeiam você capitão (ninguém mais queria o cargo mesmo).
+46.0|Há anos sua família se fixou no Novo Mundo. Um nobre rico usou um juiz corrupto para tomar as terras e prender você. Você foge e vai atrás da família perdida.
+47.0|Por fim, você encontra bucaneiros numa taverna, sem quase nenhum dobrão. "Camarada", eles chamam, "venha com a gente."
+48.0|Você é um hábil capitão mercante. Um oficial da Companhia das Índias Ocidentais lhe propõe comandar uma viagem às Índias.
+49.0|Meses depois você está nas Índias Ocidentais. Um dia, um navio espanhol aborda o seu! "Escória estrangeira não entra aqui", diz o líder, sacando a espada.
+50.0|Você quer tentar a sorte no mar. As histórias dos corsários agitam seu sangue.
+51.0|Você decide buscar uma vida de aventuras.
+52.0|Você vive entre os bucaneiros da costa, aprendendo a atirar e a manobrar um navio. Acima de tudo, aprende a liderar.
+53.0|Você herdou um navio. Pena que as novas leis de comércio da Inglaterra e da França acabaram com o lucro... mas dizem que nas Índias ninguém liga para as regras.
+54.0|Na véspera de uma grande expedição, o líder adoece! Você se oferece para comandar a viagem.
+55.0|"Terra à vista!", grita o vigia. Vocês chegaram às Índias Ocidentais!
+57.0|Logo você comanda um belo navio rumo ao oeste.
+58.0|Dias depois você topa com um navio espanhol. Você saúda, e eles abordam! "Escória herege estrangeira não entra aqui", diz o líder, sacando a espada.
+59.0|Trem de Prata
+60.0|Frota de Ouro
+61.0|Incógnito
+62.0|uns poucos
+63.0|muitos
+64.0|em-vindo ao Pirates Gold!
+65.0|A animação %d foi removida.
+66.0|            Diário de bordo             
+67.0|             Mapa do Caribe             
+68.0|            Situação pessoal            
+69.0|              Salvar jogo               
+70.0|             Seguir viagem              
+71.0|         Situação da tripulação         
+72.0|            Mapas do tesouro            
+73.0|$1Reviva a era de ouro da pirataria nos mares do Caribe.$0
+74.0|O que deseja fazer?
+76.0|$1Escolha a expedição:$0\r  San Juan (John Hawkins, 1569)\r  Trem de Prata (Francis Drake, 1573)\r  Frota de Ouro (Piet Heyn, 1628)\r  Saque a Maracaibo (L'Ollonais, 1666)\r  Pirata do Rei (Henry Morgan, 1671)\r  Derradeira Viagem (Barão de Pointis, 1697)
+77.0|$1Período Histórico$0
+79.0|$1Sobrenome$0
+80.0|$1Nível de Dificuldade$0
+81.0|$1Habilidade Especial$0
+82.0|$1Nação$0
+83.0|Trem de Prata
+84.0|Frota de Ouro
+86.0|O chamado do mar é forte, e talvez você ainda tenha alguns bons anos.\r$1Você vai...$0\r  Seguir aposentado?\r  Voltar à vida de pirata?
+87.0|$1Quer registrar seus feitos no Salão da Fama dos Piratas?$0\r  Sim\r  Não
+88.0|As novas aventuras\rdo pirata %s...
+89.0|%s%s, fazendo de você %s membro da comunidade.
+90.0|Você se aposentou aos %d anos.\r
+91.0|Você resgatou %s membro%s da família.\r
+92.0|Você foi ferido %s.\r
+93.0|Pontos de pirata: %d/100   Posto: %s
+94.0|$1Quer jogar outra partida?$0\r  Sim\r  Não
+95.0|Adeus.
+96.0|Suas aventuras no mar fizeram de você %s em %s, onde %s
+97.0|O rei da %s faz de você conselheiro de confiança. Seus feitos viram lenda.
+98.0|O rei da %s lhe concedeu o título de %s. Você volta à %s como herói!
+99.0|$1Qual arma você vai usar?$0\r  Florete\r  Espada longa\r  Alfanje
+100.0|$1Quer mesmo %s?$0\r  Sim\r  Não
+101.0|Couros
+102.0|Tabaco
+103.0|Açúcar
+105.0|(casado)
+106.0|Navios:\r
+108.0|Falta ouro!\r
+109.0|dividir o saque
+110.0|encerrar o jogo
+111.0|  subir ao nível %s?     \r
+112.0|%s em %s (%u)\r%s; %g0 peças de ouro.
+113.0|%n e
+114.0|Latitude: %uN
+115.0|Longitude: %uO
+116.0|-caçador
+117.0|$1%s %u, %u$0\r  Seguir viagem\r  Situação do bando\r  Situação pessoal\r  Diário de bordo\r%s  Cidades\r  Posição no mapa\r%s
+118.0|Ouro: %g0\rBando: %s\rBando: %u
+119.0|%s\r\rIdade: %u %s\rSaúde: %s\rOuro: %g0\rTerras: %u acres\r\rReputação:\r %s\r %s\r\r%s
+120.0|Você bate em retirada e consegue escapar da batalha.
+121.0|%n partiu para %s há alguns meses.
+122.0|%n agora está em %s.
+123.0|A chamada revela que %d tripulantes desertaram.
+124.0|%n pula no mar e foge!
+125.0|"Não negociamos com piratas!"
+126.0|Há poucos homens para todos os navios! Qual deles você vai abandonar?\r
+127.0|É preciso jogar carga fora!
+128.0|Você chegou à bela %s de %s. %s A bandeira %s tremula sobre a cidade. %s
+129.0|$1O que fazer?$0\r  %s\r  Atacar a cidade\r  Entrar escondido\r  Ir embora
+130.0|Ao chegar perto da cidade, o forte abre fogo!
+131.0|Um de seus navios foi afundado!
+132.0|O vigia avisa: vela no horizonte. %s\r$1Vamos...$0\r  Investigar?\r  Seguir viagem?
+133.0|"Estamos em águas %s", lembra o imediato.
+134.0|Parece %s, capitão.\r$1Vamos...$0\r  Investigar?\r  Fugir?
+135.0|"Arrgh! Lá vem o %s pirata%s, %n! Está nos caçando, capitão!"
+136.0|Traz a bandeira %s, capitão.\r$1Vamos...$0\r  Partir para a luta?\r  Pedir notícias?\r  Fugir?
+137.0|Temos %d homens e %d canhões prontos para a batalha. Ventos: %s. Qual navio você vai comandar?\r%s
+138.0|Capitão, só temos comida para %d dias!
+139.0|O taverneiro escuta com interesse enquanto você descreve %s.
+140.0|"Ele está nos alcançando, capitão!  Vamos ter de lutar!"
+141.0|Não há homens para o último navio, e com pesar você o abandona.

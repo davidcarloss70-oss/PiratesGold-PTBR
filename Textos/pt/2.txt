@@ -1,0 +1,153 @@
+143.0|"Não há mais espaço nos porões", diz o imediato. "Vai ter de deixar mais carga para trás."
+144.0|Faltam tenentes para comandar todos os navios! Qual deles você vai abandonar?\r
+145.0|Você vê o Espanhol Malvado %n saindo pelos fundos. Ele saca a espada!
+146.0|"Você é um grande espadachim. Vou contar o que sei. Quem você procura (%s) está em cativeiro numa fazenda remota. Este mapa pode ajudar na busca."
+147.0|"Então você me trouxe o desprezível pirata %n. O rei vai gostar muito da notícia."
+148.0|"Em reconhecimento aos serviços à coroa %s, eu lhe concedo o título de %s!"
+149.0|"Também lhe concedo %u acres de terra", completa o governador.
+150.0|"A família de %n pagará resgate de %g0 peças de ouro pela volta dele", diz o governador.\r$1Você vai...$0\r  Aceitar o ouro\r  Esperar oferta melhor
+151.0|"Tenho notícias sobre quem você perdeu (%s)", diz o governador. "O Espanhol Malvado %n sabe o paradeiro: %s!"
+152.0|"Foi visto pela última vez na cidade de %s."
+153.0|Seu tenente desafia você. "Capitão, você é um frouxo e um covarde. Este navio agora é meu!" Você saca a espada.
+154.0|O imediato avisa: "Os homens estão inquietos. Sem saque logo, vai ter motim!"
+155.0|O governador apresenta a filha. %n a está cortejando, mas ela parece gostar de você!\r$1Você vai...$0\r  Puxar conversa?\r  Pedir em casamento?
+156.0|"Ora! Que atrevimento! Que tipo de dama você pensa que sou? Sou uma dama bela e refinada", exclama ela.
+157.0|"Ah! Que gentileza", ela responde, "mas meu pretendente é um homem muito distinto. Quando você também se destacar, podemos voltar ao assunto."
+158.0|"Você conquistou meu coração, %s %s. Mas meu pretendente é muito ciumento. Ele vai desafiar você para um duelo!"\r$1Você vai...$0\r  Lutar o duelo\r  Retirar o pedido
+159.0|Entre festa e alegria, vocês se casam.
+160.0|A filha do governador está encantada com você. Ela aceita colher informações para você na casa do pai.
+161.0|O governador oferece uma Carta de Corso %s por %g0 peças de ouro.\r$1Vai pagar?$0\r  Sim\r  Não
+162.0|"Você ofendeu a coroa %s, mas podemos perdoar as ofensas por %g0 peças de ouro."\r$1Vai pagar?$0\r  Sim\r  Não
+163.0|Você conversa com o governador sobre vários assuntos.
+164.0|Nada acontece na taverna.
+165.0|"Vejam! É aquele lobo do mar %s: %s %s!" Um grupo barulhento de %d homens quer entrar no seu bando.\r$1Você vai...$0\r  Aceitar?\r  Mandar embora?
+166.0|Um viajante de %s oferece informações por %g0 peças de ouro.\r$1Aceita?$0\r  Sim\r  Não
+167.0|Um pirata maltrapilho oferece parte de um velho mapa do tesouro por 500 peças de ouro.\r$1O que fazer?$0\r  Comprar o mapa\r  Não, obrigado
+168.0|A gente %s sabe bem das idas e vindas das pessoas importantes de %s.\r$1Quer perguntar sobre...$0\r%s  Ninguém?
+169.0|O saque é contado e dividido. Cada tripulante recebe %g0 peças de ouro. O bando fica %s com a parte.
+170.0|Como %s capitão do bando, você recebe %d partes de oficial, num total de %g0 peças de ouro.
+171.0|O bando sai gingando para torrar o ouro suado.\r$1Você vai...$0\r  Planejar outra expedição?\r  Deixar de ser corsário?\r
+172.0|A notícia da expedição corre pelas ilhas. Pequenos grupos de homens valentes voltam para seu bando.
+173.0|Sua aventura no Caribe terminou.
+174.0|Seus oficiais e tripulantes vão servir a um capitão mais jovem e ativo. Com tristeza, você decide que é hora de parar.
+175.0|Perdido o último navio, você vai parar numa ilha desconhecida. Passam-se meses...
+176.0|Um dia surge um pequeno navio. Você reconhece antigos tripulantes! Eles aceitam levar você de volta como %s capitão.
+177.0|Ao entrar escondido na cidade, um guarda do governador reconhece você. "Alto, pirata covarde!", grita.
+178.0|Capitão, tomamos %sum navio de %d canhões, tipo %s, de %d toneladas. Cabem %d toneladas no porão.\r$1Ficamos com ele?$0\r  Sim, mandar tripulação\r  Não, saquear e afundar
+179.0|"Tenho informações que podem valer muito", diz %n.\r$1Você vai...$0\r  Perguntar da Frota de Ouro?\r  Perguntar do Trem de Prata?\r  Pedir resgate por ele?
+180.0|$1Capitão, %d marujos querem entrar no bando.$0\r  Aceitar\r  Recusar
+181.0|Seu navio afunda nas ondas.
+182.0|O navio inimigo pega fogo e é destruído.
+183.0|O sol se põe e a batalha termina.
+184.0|"Eles baixaram a bandeira, capitão!", festeja o bando.
+185.0|Os dois navios se chocam. Na fumaça, você vê %s se aproximando.
+186.0|Enquanto você foge, o navio inimigo intacto alcança um lento navio (%s) da sua frota e o captura!
+187.0|Você encalha longe do forte. Os homens se recusam a marchar e voltam aos navios.
+188.0|Você fugiu de um combate pessoal! Só muitos atos de bravura vão limpar essa mancha na sua honra.
+189.0|Seus homens fogem em pânico quando a luta vira contra eles. Você segue lutando e é ferido. Preso em %s, você aguarda seu destino...
+190.0|Passam-se meses. Por sorte, você ainda é jovem e saudável.
+191.0|Os meses cobram seu preço em ânimo e vigor. O tempo passa devagar...
+192.0|Os meses se arrastam, com desânimo e doenças. Talvez seja hora de largar essa vida e sossegar.
+193.0|Cada mês parece eterno. A idade e as velhas feridas minam suas forças. Talvez dê para fazer só mais uma viagem...
+194.0|O bando passa fome! Um grupo revoltado deserta e leva parte do saque.
+195.0|O bando passa fome! Um grupo revoltado deserta e leva parte do saque.
+196.0|Um de seus navios bate num recife raso. A água entra depressa!
+197.0|Você acha %g0 reluzentes peças de ouro e prata.
+198.0|Resgate feito: %s! "Tenho uma história misteriosa para contar", diz quem você salvou (%s).
+199.0|Você achou o tesouro perdido dos incas! 100.000 peças de ouro são levadas a bordo.
+200.0|Você capturou a Frota de Ouro espanhola! Uma enxurrada de ouro e joias enche seu navio.
+201.0|Você capturou o Trem de Prata, com uma fortuna em prata do Peru!
+202.0|"Há muitos anos, os espanhóis saquearam a capital inca. Parte do tesouro foi escondida no Caribe. Achei um pedaço do mapa desse tesouro incrível."
+203.0|Você cava por três dias. Não há tesouro aqui.
+204.0|Antigos companheiros trocam você por um nobre que capturaram. Eles aceitam levar você de volta como %s capitão.
+205.0|O ataque a %s fracassou.
+206.0|Seus homens escalam os muros do forte. O comandante do forte ataca você.
+207.0|A guarnição foge. A antes orgulhosa %s está à sua mercê. O bando começa a juntar ouro e objetos de valor.
+208.0|O governador foge da sua turba vitoriosa. Você pode empossar outro.\r$1Ele será...$0\r  Da Espanha?\r  Da Inglaterra?\r  Da França?\r  Da Holanda?
+209.0|A cidade foi avisada. %s do ouro dela foi escondido.
+210.0|Uma salva de canhões do forte afugenta você.
+211.0|Seu navio sai do alcance do inimigo.
+212.0|O navio inimigo sai do alcance.
+213.0|"Lamento que você não tenha cumprido a missão."
+214.0|"Tenho uma missão urgente para você."\r$1Você vai...$0\r  Aceitar a missão?\r  Recusar a missão?
+215.0|"Entregue esta carta ao meu primo em %s. Depressa, por favor."
+216.0|"Leve estes documentos secretos ao meu meio-irmão, um espião em %s. O futuro dele depende da sua pressa."
+217.0|"O terrível pirata %n ronda o mar na costa de %s.  Capture-o com seu bando de degoladores."
+218.0|"Meu filho está preso em %s. Tome a cidade e liberte-o!"
+219.0|O primo do governador de %s recebe a carta. "Nosso governo vai premiar este serviço."
+220.0|O meio-irmão do governador de %s recebe os documentos. "O rei vai apreciar seu esforço."
+221.0|O governador de %s vai gostar muito da captura do pirata %n e seu bando.
+222.0|O filho do governador de %s é libertado da cela escura.  "Meu pai vai premiar este nobre feito", exclama.
+223.0|"Muito me alegra que você tenha cumprido a missão", diz o governador. "Seu serviço será lembrado."
+224.0|"Faz muitos meses que navegamos, capitão. Os homens querem dividir o saque."
+225.0|Ao entrar na cidade, você dá com um grupo de moradores. O líder se adianta.
+226.0|Escolha onde salvar:
+227.0|Só dá para salvar dentro de uma cidade!
+228.0|Registro inválido. Escolha outro ou saia.
+229.0|$1Começar nova carreira?$0
+230.0|$1Continuar jogo salvo?$0
+231.0|$1Comandar expedição famosa?$0
+232.0|$1Travar um duelo?$0
+233.0|$1Ver o Salão da Fama?$0
+234.0|$1O Império da Prata$0
+235.0|$1Mercadores e Contrabando$0
+236.0|$1Os Novos Colonos$0
+237.0|$1Guerra por Lucro$0
+238.0|$1Os Heróis Bucaneiros$0
+239.0|$1Ocaso dos Piratas
+240.0|$1Aprendiz$0
+241.0|$1Marujo$0
+242.0|$1Aventureiro$0
+243.0|$1Corsário$0
+244.0|$1Esgrima$0
+245.0|$1Navegação$0
+246.0|$1Artilharia$0
+247.0|$1Lábia e Charme$0
+248.0|$1Medicina$0
+249.0|$1Expedição Famosa$0
+250.0|$1San Juan$0
+251.0|$1Trem de Prata$0
+252.0|$1Frota de Ouro$0
+253.0|$1Saque a Maracaibo$0
+254.0|$1Pirata do Rei$0
+255.0|$1Derradeira Viagem
+256.0|$1Partir para a aventura !$0
+257.0|$1Voltar ao menu principal$0
+258.0|Projeto e programação originais\r\rSid Meier
+259.0|Projeto original adicional\r\rArnold Hendrick
+260.0|Gerência do projeto\r\rPaul Murphy
+261.0|Projeto de Pirates! Gold para Sega\r\rPaul Murphy com Joe Hellesen, Eric Repasy, Tim Trzepacz, Michael Bazzell
+262.0|Programação de Pirates! Gold para Sega\r\rJoe Hellesen
+263.0|Programação de Pirates! Gold para Sega\r\rEric Repasy
+264.0|Programação de Pirates! Gold para Sega\r\rTim Trzepacz
+265.0|Ferramentas de programação\r\rEric Repasy, Tim Trzepacz
+266.0|Ajuda na programação\r\rDavid McKibbin
+267.0|Gráficos e animação\r\rMichael Bazzell
+268.0|Ajuda na arte\r\rPatrick Downey
+269.0|Ilustrações do manual\r\rMark Glidden
+270.0|Pintura da capa\r\rJohn Porter
+271.0|Arte dos mapas\r\rRebecca Butcher
+272.0|Arte da embalagem\r\rMoshe Milich
+273.0|Programação de som\r\rScott Patterson
+274.0|Música\r\rJeffery Briggs, Roland Rizzo
+275.0|Controle de qualidade\r\rMick Uhl, Mark Reis, Mike Rea,\rDavid K Osborn, Andy Mazurek,\rDavid Ginsburg, Lord M/A,\rDavid Leary e James Neal
+276.0|Projeto e layout do manual\r\rJoe Morel
+277.0|Produção\r\rTony Parks
+278.0|$1Jogadores$0
+279.0|$1Tipo de jogo$0
+280.0|$1Arma do jogador %d$0
+281.0|$1Lutar!$0
+282.0|$1Luta única$0
+283.0|$1Melhor de 3$0
+284.0|$1Melhor de 5$0
+285.0|$1Eliminatória$0
+286.0|$1Travar um duelo$0
+287.0|Jogador %d vence
+288.0|Jogador 1:%d  Jogador 2:%d
+289.0|Computador
+290.0|Capitão, ele está armando os canhões! Vamos ter de lutar!
+291.0|Sem bando para defender você, o povo da cidade o domina. Você é ferido e jogado na prisão.
+292.0|Erro de barramento
+293.0|Erro de endereço
+294.0|Erro de divisão
+295.0|Contador de programa: 

@@ -1,0 +1,12 @@
+ROM/
+Edicoes/
+*.md.bak
+*.bin
+*.gen
+*.smd
+*.srm
+*.zip
+*.7z
+__pycache__/
+# roteiro em inglês extraído da ROM: gere com Ferramentas/textos.py
+Textos/original.txt
